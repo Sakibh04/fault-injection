@@ -1,3 +1,4 @@
 sim
 *.vcd
 __pycache__/
+results/build/
