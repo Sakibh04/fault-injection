@@ -1,0 +1,6 @@
+TARGET defence/pw_fsm_a3.v
+Without a fault:
+RESULT pw=a5 unlocked=1 detected=0
+RESULT pw=3c unlocked=0 detected=0
+Under attack:
+  A4 bit flip     early Valid     : 10/150 faults succeeded, 119 detected  (e.g. cycle 0, mask 9: 3->5 became 12)
