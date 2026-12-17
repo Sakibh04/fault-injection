@@ -1,0 +1,6 @@
+TARGET defence/pw_fsm_a1.v
+Without a fault:
+RESULT pw=a5 unlocked=1 detected=0
+RESULT pw=3c unlocked=0 detected=0
+Under attack:
+  A1 clock glitch skip Data Input : 0/150 faults succeeded, 40 detected
